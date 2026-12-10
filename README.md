@@ -1,56 +1,84 @@
+# Hi, I'm John Gitau Kihara 👋
 
-### Hi, I’m [Your Name] 👋
+## 👨‍💻 About Me
 
-I’m a Software Engineer and Data Analyst based in [Nairobi, Kenya]. I like building reliable backend systems and turning messy, raw data into clear decisions. 
+I'm John Gitau, a Software Engineer Data Analyst> based in **Nairobi, Kenya**, with a strong interest in building solutions around tech and data.
 
-Right now, I’m focused on **[Project or Company Name](https://example.com)**—[one honest sentence about what you're building or analyzing, e.g., building data pipelines to track local supply chain efficiency].
+I build applications across the full stack, working with Python, Java, C, C++, JavaScript, React, Django and SQL. I enjoy turning ideas into functional software, exploring new technologies and solving problems through code.
 
-<p align="left">
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com">
-    <img src="https://shields.io" alt="X" />
-  </a>
-  <a href="https://yourportfolio.com">
-    <img src="https://shields.io" alt="Portfolio" />
-  </a>
-  <a href="mailto:you@example.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
+Beyond development, I'm interested in Cybersecurity, Artificial Intelligence, IoT and embedded systems.
+
+I believe in continuous learning, practical experimentation and building technology that makes a difference.
+
+- 🎓 BSc Data Science and Analytics - JKUAT
+- 💻 Data Science and Analytics
+- 🔐 Software Engineering
+- 🤖 Machine Learning
+- 🌍 Based in Kenya
+- 🤝 Open to collaboration and interesting projects
+## 🛠️ Tech Stack
+
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Frontend Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Backend Development & Databases**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Development Tools & Operating Systems**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+## 🔭 Featured Projects
+
+### Samaki360
+A full-stack platform focused on demonstrating and validating practical skills.
+
+### ThermoWeave
+A smart thermal management concept combining sensors, phase-change materials and predictive intelligence.
+
+### Smart Glasses for the Blind
+An assistive technology project exploring technology-driven solutions for visually impaired users.
+
+Explore more projects in my repositories.
+
+## 🎯 Areas of Interest
+
+- Full-Stack Software Development
+- Cybersecurity
+- Artificial Intelligence & Machine Learning
+- Internet of Things (IoT)
+- Embedded Systems
+- Software Engineering
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gitakihara&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gitakihara&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gitakihara&theme=tokyonight&hide_border=true"/>
+</p>
 
-#### Things I’ve built & analyzed
-
-**[Project 1: e.g., Automated ETL Pipeline & Dashboard](https://github.com)**  
-[One plain-English sentence on what it does and why you built it, e.g., Built a Python and PostgreSQL pipeline that cleans daily sales data and feeds an interactive dashboard.]
-
-<a href="https://github.com">
-  <img src="https://placeholder.com" alt="Project 1 Preview" width="600" />
-</a>
-
-<br/>
-
-**[Project 2: e.g., REST API for Local Transit Data](https://github.com)**  
-[What problem it solves, e.g., A lightweight FastAPI service that tracks route delays and exposes clean JSON endpoints for commuter apps.]
-
-<a href="https://github.com">
-  <img src="https://placeholder.com" alt="Project 2 Preview" width="600" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gitakihara)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/john-gitau-1430b8275/)
 
 ---
 
-#### Tools I reach for most
-* **Software Engineering:** Python, TypeScript, Node.js, FastAPI, Docker, Git
-* **Data & Analytics:** SQL (PostgreSQL, BigQuery), Pandas, dbt, Airflow, Power BI / Tableau
-* **Currently exploring:** [e.g., DuckDB for local analytics, Rust, or LLMs for unstructured data]
-
----
-
-#### Outside of work
-When I step away from my terminal and spreadsheets, I’m usually [e.g., running morning trails, hunting for the best specialty coffee in town, or reading non-fiction]. 
-
-I’m always happy to chat about backend architecture, data workflows, or collaborate on interesting open-source tools.
-git
+**Always learning. Always building. Always exploring.**
