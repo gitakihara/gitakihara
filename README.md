@@ -46,23 +46,23 @@ I believe in continuous learning, practical experimentation and building technol
 ## 🔭 Featured Projects
 
 ### Samaki360
-A full-stack platform focused on demonstrating and validating practical skills.
+An AI-powered fish farming management system optimizing feeding, monitoring and productivity.
 
-### ThermoWeave
-A smart thermal management concept combining sensors, phase-change materials and predictive intelligence.
+### Wafungi.Ke
+Digital platform connecting kenyan instrumentalists through collabolation and learning
 
-### Smart Glasses for the Blind
-An assistive technology project exploring technology-driven solutions for visually impaired users.
+### FoodWise
+Connecting farmers, markets, and consumers to reduce food waste through technology.
 
 Explore more projects in my repositories.
 
 ## 🎯 Areas of Interest
 
-- Full-Stack Software Development
-- Cybersecurity
-- Artificial Intelligence & Machine Learning
+- Software Engineering
+- Data Science and Analytics
+- Automation
 - Internet of Things (IoT)
-- Embedded Systems
+- Business Intelligence
 - Software Engineering
 
 ## 📊 GitHub Statistics
@@ -81,4 +81,4 @@ Explore more projects in my repositories.
 
 ---
 
-**Always learning. Always building. Always exploring.**
+**Turning data into wise insights**
